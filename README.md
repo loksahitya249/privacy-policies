@@ -1,0 +1,12 @@
+# Pramukh Studio - App Privacy Policies
+
+Hosted via **GitHub Pages** so every app has a clean, permanent `HTTPS` (`200 OK`) Privacy Policy URL for Google Play Console.
+
+## Live Policies
+- **Prathna (પ્રાર્થના)**: `prathna_privacy_policy.html`
+
+## How to Add a New App Policy
+1. Add a new file named `<appname>_privacy_policy.html` in this folder.
+2. Add a `<a class="policy-card" href="<appname>_privacy_policy.html">...</a>` entry inside `index.html`.
+3. Upload or push to GitHub. Your new URL will be live automatically at:
+   `https://<username>.github.io/<repo-name>/<appname>_privacy_policy.html`
