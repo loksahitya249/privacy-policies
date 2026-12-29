@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policies - Pramukh Studio</title>
+    <style>
+        :root {
+            --primary: #A7880D;
+            --primary-dark: #8C720A;
+            --tint: #F6F2E2;
+            --bg: #FAF8F1;
+            --card: #FFFFFF;
+            --text: #3A3008;
+            --text-secondary: #6B5608;
+            --border: #EAE4CD;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Gujarati", Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            color: #FFFFFF;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 8px 0;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 1rem;
+            opacity: 0.95;
+        }
+
+        main {
+            max-width: 780px;
+            margin: -20px auto 40px auto;
+            padding: 0 16px;
+        }
+
+        .policy-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .policy-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            background-color: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 22px;
+            text-decoration: none;
+            color: var(--text);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            transition: border-color 0.2s ease, transform 0.15s ease;
+        }
+
+        .policy-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-1px);
+        }
+
+        .policy-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin: 0 0 4px 0;
+        }
+
+        .policy-meta {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            margin: 0;
+        }
+
+        .badge {
+            flex-shrink: 0;
+            background-color: var(--tint);
+            color: var(--primary-dark);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.88rem;
+            padding: 16px;
+        }
+
+        footer a {
+            color: var(--primary-dark);
+            text-decoration: none;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Pramukh Studio</h1>
+    <p>Privacy Policies for Our Android Applications</p>
+</header>
+
+<main>
+    <div class="policy-list">
+
+        <!-- App 1: Prathna -->
+        <a class="policy-card" href="prathna_privacy_policy.html">
+            <div>
+                <div class="policy-title">Prathna (પ્રાર્થના)</div>
+                <p class="policy-meta">com.pramukh.prarthana &bull; Updated Dec 29, 2026</p>
+            </div>
+            <span class="badge">View Policy &rarr;</span>
+        </a>
+
+        <!-- Add more apps below using the same format:
+        <a class="policy-card" href="your_app_privacy_policy.html">
+            <div>
+                <div class="policy-title">App Name</div>
+                <p class="policy-meta">com.pramukh.yourapp &bull; Updated Date</p>
+            </div>
+            <span class="badge">View Policy &rarr;</span>
+        </a>
+        -->
+
+    </div>
+</main>
+
+<footer>
+    &copy; 2026 Pramukh Studio &bull; Contact:
+    <a href="mailto:pramukhstudio249@gmail.com">pramukhstudio249@gmail.com</a>
+</footer>
+
+</body>
+</html>
