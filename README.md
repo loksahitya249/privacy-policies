@@ -4,6 +4,8 @@ Hosted via **GitHub Pages** so every app has a clean, permanent `HTTPS` (`200 OK
 
 ## Live Policies
 - **Prathna (પ્રાર્થના)**: `prathna_privacy_policy.html`
+- **Marriage Songs (લગ્ન ગીતો)**: `marriage_songs_privacy_policy.html`
+- **Swami Vivekanand (સ્વામી વિવેકાનંદ)**: `swami_vivekananda_privacy_policy.html`
 
 ## How to Add a New App Policy
 1. Add a new file named `<appname>_privacy_policy.html` in this folder.
