@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policies - Pramukh Studio</title>
+    <title>ગુજ્જુ લોકસાહિત્ય • Privacy Policies</title>
     <style>
         :root {
             --primary: #A7880D;
@@ -16,233 +16,1128 @@
             --border: #EAE4CD;
         }
 
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
 
         body {
             margin: 0;
             padding: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Gujarati", Arial, sans-serif;
-            background-color: var(--bg);
+            overflow-x: hidden;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Gujarati", "Shruti", Arial, sans-serif;
+            background:
+                radial-gradient(circle at 12% 8%, rgba(212, 175, 55, 0.16), transparent 34%),
+                radial-gradient(circle at 88% 4%, rgba(167, 136, 13, 0.12), transparent 32%),
+                var(--bg);
             color: var(--text);
-            line-height: 1.6;
+            line-height: 1.5;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
         }
 
         header {
-            background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse at 22% 15%, rgba(255, 244, 204, 0.42), transparent 48%),
+                radial-gradient(ellipse at 82% 85%, rgba(107, 81, 6, 0.30), transparent 50%),
+                linear-gradient(135deg, rgba(122, 93, 8, 0.90) 0%, rgba(167, 136, 13, 0.80) 52%, rgba(196, 162, 46, 0.72) 100%);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
             color: #FFFFFF;
-            padding: 40px 20px;
+            padding: 38px 20px 58px 20px;
             text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.32);
+        }
+
+        header::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image:
+                radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px),
+                radial-gradient(rgba(255, 248, 220, 0.10) 1.5px, transparent 1.5px);
+            background-size: 26px 26px, 52px 52px;
+            background-position: 0 0, 13px 13px;
+            opacity: 0.48;
+            pointer-events: none;
+        }
+
+        .sahitya-watermark {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            user-select: none;
+        }
+
+        .sahitya-watermark span {
+            position: absolute;
+            font-weight: 700;
+            color: rgba(255, 250, 232, 0.11);
+            line-height: 1;
+        }
+
+        .wm-1 { top: 8px; left: 5%; font-size: 4.8rem; transform: rotate(-12deg); }
+        .wm-2 { bottom: 16px; left: 16%; font-size: 3.4rem; transform: rotate(8deg); }
+        .wm-3 { top: 14px; right: 6%; font-size: 4.6rem; transform: rotate(10deg); }
+        .wm-4 { bottom: 12px; right: 18%; font-size: 3.5rem; transform: rotate(-8deg); }
+
+        .hero-inner {
+            position: relative;
+            z-index: 1;
+            max-width: 780px;
+            margin: 0 auto;
+        }
+
+        .hero-pill {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.36);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            color: #FFFDF5;
+            padding: 5px 16px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            margin-bottom: 12px;
         }
 
         header h1 {
             margin: 0 0 8px 0;
-            font-size: 2rem;
-            font-weight: 700;
+            font-size: clamp(2rem, 4.6vw, 2.75rem);
+            font-weight: 800;
+            letter-spacing: 0.01em;
+            text-shadow: 0 2px 14px rgba(74, 55, 4, 0.30);
+        }
+
+        .ornament {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 8px auto 10px auto;
+            max-width: 240px;
+            color: rgba(255, 250, 224, 0.90);
+            font-size: 0.85rem;
+        }
+
+        .ornament::before,
+        .ornament::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(255, 250, 224, 0.72), transparent);
         }
 
         header p {
             margin: 0;
-            font-size: 1rem;
-            opacity: 0.95;
+            font-size: 0.98rem;
+            color: rgba(255, 252, 240, 0.96);
+            text-shadow: 0 1px 6px rgba(74, 55, 4, 0.18);
         }
 
         main {
-            max-width: 780px;
-            margin: -20px auto 40px auto;
-            padding: 0 16px;
+            position: relative;
+            z-index: 2;
+            flex: 1;
+            width: 100%;
+            max-width: 1200px;
+            margin: -30px auto 36px auto;
+            padding: 0 20px;
+        }
+
+        .toolbar {
+            background: rgba(255, 255, 255, 0.80);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            border-radius: 16px;
+            padding: 14px 16px;
+            margin-bottom: 18px;
+            box-shadow: 0 10px 28px rgba(92, 70, 6, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .search-input {
+            flex: 1 1 240px;
+            min-width: 0;
+            padding: 10px 14px;
+            font-size: 0.94rem;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: rgba(250, 248, 241, 0.92);
+            color: var(--text);
+            outline: none;
+            transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .search-input:focus {
+            border-color: var(--primary);
+            background: #FFFFFF;
+            box-shadow: 0 0 0 3px rgba(167, 136, 13, 0.14);
+        }
+
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            align-items: center;
+        }
+
+        .filter-btn {
+            border: 1px solid var(--border);
+            background: rgba(250, 248, 241, 0.9);
+            color: var(--text-secondary);
+            padding: 6px 13px;
+            border-radius: 999px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary-dark);
+        }
+
+        .filter-btn.active {
+            background: var(--primary-dark);
+            border-color: var(--primary-dark);
+            color: #FFFFFF;
+        }
+
+        .count-label {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            font-weight: 600;
+            margin-left: auto;
+            white-space: nowrap;
         }
 
         .policy-list {
-            display: flex;
-            flex-direction: column;
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
             gap: 14px;
         }
 
         .policy-card {
+            min-width: 0;
             display: flex;
-            align-items: center;
+            flex-direction: column;
             justify-content: space-between;
-            gap: 16px;
+            gap: 10px;
             background-color: var(--card);
             border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 20px 22px;
-            text-decoration: none;
+            border-radius: 14px;
+            padding: 15px 16px;
             color: var(--text);
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-            transition: border-color 0.2s ease, transform 0.15s ease;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.035);
+            transition: border-color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
         }
 
         .policy-card:hover {
             border-color: var(--primary);
             transform: translateY(-1px);
+            box-shadow: 0 5px 14px rgba(140, 114, 10, 0.10);
+        }
+
+        .title-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 3px;
+        }
+
+        .color-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            flex-shrink: 0;
+            border: 1px solid rgba(0, 0, 0, 0.16);
         }
 
         .policy-title {
-            font-size: 1.15rem;
+            font-size: 0.96rem;
             font-weight: 700;
             color: var(--primary-dark);
-            margin: 0 0 4px 0;
+            line-height: 1.3;
         }
 
         .policy-meta {
-            font-size: 0.88rem;
+            font-size: 0.78rem;
             color: var(--text-secondary);
             margin: 0;
+            padding-left: 18px;
+        }
+
+        .card-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding-top: 8px;
+            border-top: 1px solid #F2ECD7;
         }
 
         .badge {
-            flex-shrink: 0;
+            flex: 1;
+            text-align: center;
+            text-decoration: none;
+            padding: 6px 10px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            white-space: nowrap;
+            transition: all 0.15s ease;
+        }
+
+        .badge-play {
+            background-color: #FFFFFF;
+            color: var(--primary-dark);
+            border: 1px solid var(--border);
+        }
+
+        .badge-play:hover {
+            border-color: var(--primary);
+            background-color: var(--bg);
+        }
+
+        .badge-soon {
+            background-color: #F4F2EA;
+            color: #8A8168;
+            border: 1px dashed #DDD6BE;
+            cursor: default;
+        }
+
+        .badge-policy {
             background-color: var(--tint);
             color: var(--primary-dark);
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
+            border: 1px solid transparent;
+        }
+
+        .badge-policy:hover {
+            background-color: var(--primary-dark);
+            color: #FFFFFF;
+        }
+
+        .empty-state {
+            display: none;
+            text-align: center;
+            background: var(--card);
+            border: 1px dashed var(--border);
+            border-radius: 12px;
+            padding: 32px 16px;
+            color: var(--text-secondary);
         }
 
         footer {
             text-align: center;
             color: var(--text-secondary);
             font-size: 0.88rem;
-            padding: 16px;
+            padding: 16px 16px 28px 16px;
         }
 
         footer a {
             color: var(--primary-dark);
-            text-decoration: none;
             font-weight: 600;
+            text-decoration: none;
+        }
+
+        footer a:hover { text-decoration: underline; }
+
+        /* Large desktop & ultrawide screens */
+        @media (min-width: 1360px) {
+            main {
+                max-width: 1420px;
+                padding: 0 28px;
+            }
+            header {
+                padding: 48px 24px 68px 24px;
+            }
+            .policy-list {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+                gap: 16px;
+            }
+        }
+
+        /* Tablet screens */
+        @media (max-width: 960px) {
+            main {
+                padding: 0 16px;
+            }
+            .policy-list {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
+            .search-input {
+                flex: 1 1 100%;
+            }
+            .filters {
+                flex: 1 1 auto;
+            }
+        }
+
+        /* Mobile screens */
+        @media (max-width: 600px) {
+            header {
+                padding: 28px 14px 46px 14px;
+            }
+            header h1 {
+                font-size: 1.8rem;
+            }
+            header p {
+                font-size: 0.9rem;
+            }
+            .wm-1, .wm-3 { font-size: 3.1rem; }
+            .wm-2, .wm-4 { font-size: 2.3rem; }
+            main {
+                margin: -24px auto 28px auto;
+                padding: 0 12px;
+            }
+            .toolbar {
+                padding: 12px;
+                border-radius: 14px;
+                gap: 10px;
+            }
+            .filters {
+                width: 100%;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                padding-bottom: 2px;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+            }
+            .filters::-webkit-scrollbar {
+                display: none;
+            }
+            .filter-btn {
+                padding: 7px 13px;
+                font-size: 0.84rem;
+            }
+            .count-label {
+                width: 100%;
+                margin-left: 0;
+                text-align: right;
+            }
+            .policy-list {
+                grid-template-columns: 1fr;
+                gap: 11px;
+            }
+            .policy-card {
+                padding: 14px;
+            }
+            .badge {
+                padding: 8px 12px;
+                font-size: 0.84rem;
+                min-height: 38px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+            }
+            footer {
+                font-size: 0.82rem;
+                padding: 14px 12px 24px 12px;
+            }
         }
     </style>
 </head>
 <body>
 
 <header>
-    <h1>Pramukh Studio</h1>
-    <p>Privacy Policies for Our Android Applications</p>
+    <div class="sahitya-watermark" aria-hidden="true">
+        <span class="wm-1">ક</span>
+        <span class="wm-2">ગ</span>
+        <span class="wm-3">ૐ</span>
+        <span class="wm-4">સ</span>
+    </div>
+    <div class="hero-inner">
+        <div class="hero-pill">પ્રમુખ સ્ટુડિયો &bull; ગુજરાતી સાહિત્ય</div>
+        <h1>ગુજ્જુ લોકસાહિત્ય</h1>
+        <div class="ornament" aria-hidden="true">&#10022;</div>
+        <p>ગુજરાતી એપ્લિકેશનની ગૂગલ પ્લે સ્ટોરની લિંક અને પ્રાઈવસી પોલિસી.</p>
+    </div>
 </header>
 
 <main>
-    <div class="policy-list">
+    <div class="toolbar">
+        <input type="search" id="searchInput" class="search-input" placeholder="એપનું નામ શોધો..." aria-label="એપનું નામ શોધો" autocomplete="off">
+        <div class="filters">
+            <button type="button" class="filter-btn active" data-filter="All">બધી (47)</button>
+            <button type="button" class="filter-btn" data-filter="Devotional">ભક્તિ (16)</button>
+            <button type="button" class="filter-btn" data-filter="Literature">સાહિત્ય (17)</button>
+            <button type="button" class="filter-btn" data-filter="Scriptures">ધર્મગ્રંથ (7)</button>
+            <button type="button" class="filter-btn" data-filter="Stories">વાર્તા (2)</button>
+            <button type="button" class="filter-btn" data-filter="Health &amp; Yoga">આરોગ્ય અને યોગ (3)</button>
+            <button type="button" class="filter-btn" data-filter="Utilities">ઉપયોગી (2)</button>
+        </div>
+        <span class="count-label" id="countLabel">47 / 47</span>
+    </div>
 
-        <!-- App 1: Prathna -->
-        <a class="policy-card" href="prathna_privacy_policy.html">
-            <div>
-                <div class="policy-title">Prathna (પ્રાર્થના)</div>
-                <p class="policy-meta">com.pramukh.prarthana &bull; Updated Dec 29, 2026</p>
+    <div class="policy-list" id="policyList">
+        <div class="policy-card" data-cat="Devotional" data-search="aarti આરતી devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #A68827;" title="App theme color #A68827"></span>
+                    <div class="policy-title">Aarti (આરતી)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- App 2: Marriage Songs -->
-        <a class="policy-card" href="marriage_songs_privacy_policy.html">
-            <div>
-                <div class="policy-title">Marriage Songs (લગ્ન ગીતો)</div>
-                <p class="policy-meta">com.pramukh.marriageSongs &bull; Updated Dec 29, 2026</p>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.aarti" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="aarti_privacy_policy.html">View Policy</a>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- App 3: Swami Vivekanand -->
-        <a class="policy-card" href="swami_vivekananda_privacy_policy.html">
-            <div>
-                <div class="policy-title">Swami Vivekanand (સ્વામી વિવેકાનંદ)</div>
-                <p class="policy-meta">com.pramukh.swamiVivekananda &bull; Updated Dec 29, 2026</p>
+        </div>
+        <div class="policy-card" data-cat="Stories" data-search="akbar birbal અકબર બિરબલની વાર્તાઓ stories">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #11AFAF;" title="App theme color #11AFAF"></span>
+                    <div class="policy-title">Akbar Birbal (અકબર બિરબલની વાર્તાઓ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- App 4: Akbar Birbal -->
-        <a class="policy-card" href="akbar_birbal_privacy_policy.html">
-            <div>
-                <div class="policy-title">Akbar Birbal (અકબર બિરબલની વાર્તાઓ)</div>
-                <p class="policy-meta">com.pramukh.akbarBirbalVarta &bull; Updated Dec 30, 2026</p>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.akbarBirbalVarta" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="akbar_birbal_privacy_policy.html">View Policy</a>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- App 5: Bal Varta -->
-        <a class="policy-card" href="balvarta_privacy_policy.html">
-            <div>
-                <div class="policy-title">Bal Varta (બાળ વાર્તા)</div>
-                <p class="policy-meta">com.pramukh.balVarta &bull; Updated Dec 30, 2026</p>
+        </div>
+        <div class="policy-card" data-cat="Stories" data-search="bal varta બાળ વાર્તા stories">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #11AFAF;" title="App theme color #11AFAF"></span>
+                    <div class="policy-title">Bal Varta (બાળ વાર્તા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- App 6: Mahabharat -->
-        <a class="policy-card" href="mahabharat_privacy_policy.html">
-            <div>
-                <div class="policy-title">Mahabharat In Gujarati (મહાભારત)</div>
-                <p class="policy-meta">com.pramukh.mahabharat &bull; Updated Dec 30, 2026</p>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="balvarta_privacy_policy.html">View Policy</a>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- App 7: RajYog -->
-        <a class="policy-card" href="rajyog_privacy_policy.html">
-            <div>
-                <div class="policy-title">RajYog in Gujarati (રાજયોગ)</div>
-                <p class="policy-meta">com.rajyog &bull; Updated Dec 30, 2026</p>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="bapuna parna બાપુનાં પારણાં literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #100DA7;" title="App theme color #100DA7"></span>
+                    <div class="policy-title">Bapuna Parna (બાપુનાં પારણાં)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- App 8: Yogasan -->
-        <a class="policy-card" href="yogasan_privacy_policy.html">
-            <div>
-                <div class="policy-title">Yogasan In Gujarati (યોગાસન)</div>
-                <p class="policy-meta">com.pramukh.yogasan &bull; Updated Dec 30, 2026</p>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.bapunaParana" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="bapuna_parna_privacy_policy.html">View Policy</a>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- App 9: Gharelu Upchar -->
-        <a class="policy-card" href="gharelu_upchar_privacy_policy.html">
-            <div>
-                <div class="policy-title">Gharelu Upchar In Gujarati (ઘરેલુ ઉપચાર)</div>
-                <p class="policy-meta">com.pramukh.ghareluupchar &bull; Updated Dec 30, 2026</p>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="be des deepak બે દેશ દીપક literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #100DA7;" title="App theme color #100DA7"></span>
+                    <div class="policy-title">Be Des Deepak (બે દેશ દીપક)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-                <!-- Bhagavad Gita -->
-        <a class="policy-card" href="bhagavad_gita_privacy_policy.html">
-            <div>
-                <div class="policy-title">Bhagavad Gita (શ્રીમદ્ ભગવદ્ ગીતા)</div>
-                <p class="policy-meta">com.pramukh.bhagvatgeetaji &bull; Updated Dec 30, 2026</p>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.beDesDeepak" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="be_des_deepak_privacy_policy.html">View Policy</a>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- App 11: Bhakt Chintamani -->
-        <a class="policy-card" href="bhakt_chintamani_privacy_policy.html">
-            <div>
-                <div class="policy-title">Bhakt Chintamani in Gujarati (ભક્તચિંતામણી)</div>
-                <p class="policy-meta">com.bhaktchintamani &bull; Updated Dec 31, 2026</p>
+        </div>
+        <div class="policy-card" data-cat="Scriptures" data-search="bhagavad gita શ્રીમદ્ ભગવદ્ ગીતા scriptures">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #222222;" title="App theme color #222222"></span>
+                    <div class="policy-title">Bhagavad Gita (શ્રીમદ્ ભગવદ્ ગીતા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-
-        <!-- Add more apps below using the same format:
-        <a class="policy-card" href="your_app_privacy_policy.html">
-            <div>
-                <div class="policy-title">App Name</div>
-                <p class="policy-meta">com.pramukh.yourapp &bull; Updated Date</p>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.bhagvatgeetaji" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="bhagavad_gita_privacy_policy.html">View Policy</a>
             </div>
-            <span class="badge">View Policy &rarr;</span>
-        </a>
-        -->
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="bhakt chintamani in gujarati ભક્તચિંતામણી devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #6C1F33;" title="App theme color #6C1F33"></span>
+                    <div class="policy-title">Bhakt Chintamani in Gujarati (ભક્તચિંતામણી)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.bhaktchintamani" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="bhakt_chintamani_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="bhazan and thal ભજન રસથાળ devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #11AFAF;" title="App theme color #11AFAF"></span>
+                    <div class="policy-title">Bhazan and Thal (ભજન રસથાળ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="bhazan_rasthal_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Scriptures" data-search="brahm sutra બ્રહ્મ સૂત્ર scriptures">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #19B6BC;" title="App theme color #19B6BC"></span>
+                    <div class="policy-title">Brahm Sutra (બ્રહ્મ સૂત્ર)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.brahmsutraBook" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="brahm_sutra_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="chalisha ચાલીસા devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #E0F2F4;" title="App theme color #E0F2F4"></span>
+                    <div class="policy-title">Chalisha (ચાલીસા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.chalisha" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="chalisha_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="chankya niti ચાણક્ય નીતિ literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #3D3294;" title="App theme color #3D3294"></span>
+                    <div class="policy-title">Chankya Niti (ચાણક્ય નીતિ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="chankya_niti_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="dadaji ni vato દાદાજીની વાતો literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #100DA7;" title="App theme color #100DA7"></span>
+                    <div class="policy-title">Dadaji ni Vato (દાદાજીની વાતો)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.dadajiNiVato" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="dadaji_ni_vato_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="ektaro એકતારો literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #FEDBD0;" title="App theme color #FEDBD0"></span>
+                    <div class="policy-title">Ektaro (એકતારો)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.ektaro" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="ektaro_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="gangasati na bhazan ગંગાસતી devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #71A1AD;" title="App theme color #71A1AD"></span>
+                    <div class="policy-title">Gangasati na Bhazan (ગંગાસતી)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="gangasati_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Health &amp; Yoga" data-search="gharelu upchar ઘરેલુ ઉપચાર health &amp; yoga">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #80005C;" title="App theme color #80005C"></span>
+                    <div class="policy-title">Gharelu Upchar (ઘરેલુ ઉપચાર)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="gharelu_upchar_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="gujarati halarda હાલરડા devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #BE470B;" title="App theme color #BE470B"></span>
+                    <div class="policy-title">Gujarati Halarda (હાલરડા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.halarda" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="halarda_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="hanuman chalisa શ્રી હનુમાન ચાલિસા devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #BA7043;" title="App theme color #BA7043"></span>
+                    <div class="policy-title">Hanuman Chalisa (શ્રી હનુમાન ચાલિસા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.hanumanchalisaBook" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="hanuman_chalisa_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="kankavati કંકાવટી literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #FEDBD0;" title="App theme color #FEDBD0"></span>
+                    <div class="policy-title">Kankavati (કંકાવટી)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.kankavati" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="kankavati_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="killol કિલ્લોલ literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #100DA7;" title="App theme color #100DA7"></span>
+                    <div class="policy-title">Killol (કિલ્લોલ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.kilol" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="kilol_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="krishna leela કૃષ્ણ લીલા devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #A907A4;" title="App theme color #A907A4"></span>
+                    <div class="policy-title">Krishna Leela (કૃષ્ણ લીલા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.krishnaLila" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="krishna_leela_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="kurbani ni katha કુરબાનીની કથાઓ literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #FEEAE6;" title="App theme color #FEEAE6"></span>
+                    <div class="policy-title">Kurbani Ni Katha (કુરબાનીની કથાઓ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.kurbaniNiKathao" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="kurbani_ni_kathao_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="lok geet લોક ગીત devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #A7880D;" title="App theme color #A7880D"></span>
+                    <div class="policy-title">Lok Geet (લોક ગીત)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.lokgeet" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="lok_geet_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Scriptures" data-search="mahabharat in gujarati મહાભારત scriptures">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #673AB7;" title="App theme color #673AB7"></span>
+                    <div class="policy-title">Mahabharat in Gujarati (મહાભારત)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="mahabharat_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="mansai na diva માણસાઈના દીવા literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #FEEAE6;" title="App theme color #FEEAE6"></span>
+                    <div class="policy-title">Mansai Na Diva (માણસાઈના દીવા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.mansaiNaDiva" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="mansai_na_diva_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="marriage songs લગ્ન ગીતો devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #A7880D;" title="App theme color #A7880D"></span>
+                    <div class="policy-title">Marriage Songs (લગ્ન ગીતો)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.marriageSongs" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="marriage_songs_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="mirabai મીરાંબાઈ devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #6C1F33;" title="App theme color #6C1F33"></span>
+                    <div class="policy-title">Mirabai (મીરાંબાઈ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.mirabai" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="mirabai_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="narsinh mehta નરસિંહ મહેતા devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #607D8B;" title="App theme color #607D8B"></span>
+                    <div class="policy-title">Narsinh Mehta (નરસિંહ મહેતા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.narsnighmehataPad" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="narsinh_mehta_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="navlika નવલિકાઓ literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #100DA7;" title="App theme color #100DA7"></span>
+                    <div class="policy-title">Navlika (નવલિકાઓ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="navlika_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="nitya niyam નિત્ય નિયમ devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #2D3238;" title="App theme color #2D3238"></span>
+                    <div class="policy-title">Nitya Niyam (નિત્ય નિયમ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.nityaniyam" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="nitya_niyam_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="prabhu padharya પ્રભુ પધાર્યા literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #100DA7;" title="App theme color #100DA7"></span>
+                    <div class="policy-title">Prabhu Padharya (પ્રભુ પધાર્યા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.prabhuPadharya" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="prabhu_padharya_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="prathna પ્રાર્થના devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #A7880D;" title="App theme color #A7880D"></span>
+                    <div class="policy-title">Prathna (પ્રાર્થના)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.prarthana" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="prathna_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Health &amp; Yoga" data-search="rajyog in gujarati રાજયોગ health &amp; yoga">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #C0521A;" title="App theme color #C0521A"></span>
+                    <div class="policy-title">RajYog in Gujarati (રાજયોગ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="rajyog_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Scriptures" data-search="ramayan by dongreji maharaj રામાયણ (ડોંગરેજી મહારાજ) scriptures">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #212121;" title="App theme color #212121"></span>
+                    <div class="policy-title">Ramayan by Dongreji Maharaj (રામાયણ (ડોંગરેજી મહારાજ))</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.ramayanbydongrejimaharaj" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="ramayan_dongreji_maharaj_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Scriptures" data-search="ramayan in gujarati રામાયણ scriptures">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #7323DC;" title="App theme color #7323DC"></span>
+                    <div class="policy-title">Ramayan in Gujarati (રામાયણ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.ramayan" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="ramayan_gujarati_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="sant kabir સંત કબીર devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #607D8B;" title="App theme color #607D8B"></span>
+                    <div class="policy-title">Sant Kabir (સંત કબીર)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.SantKabir" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="sant_kabir_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Scriptures" data-search="shiv puran શિવ પુરાણ scriptures">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #6C1F33;" title="App theme color #6C1F33"></span>
+                    <div class="policy-title">Shiv Puran (શિવ પુરાણ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.shivPuran" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="shiv_puran_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="sorath tara vehta pani સોરઠ, તારાં વહેતાં પાણી literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #FEEAE6;" title="App theme color #FEEAE6"></span>
+                    <div class="policy-title">Sorath Tara Vehta Pani (સોરઠ, તારાં વહેતાં પાણી)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.sorathTaraVehtaPani" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="sorath_tara_vehta_pani_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="sorthi baharvatiya સોરઠી બહારવટીયા literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #FEEAE6;" title="App theme color #FEEAE6"></span>
+                    <div class="policy-title">Sorthi Baharvatiya (સોરઠી બહારવટીયા)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.sorthiBaharvatiya" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="sorthi_baharvatiya_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="sorthna tire tire સોરઠને તીરે તીરે literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #100DA7;" title="App theme color #100DA7"></span>
+                    <div class="policy-title">Sorthna Tire Tire (સોરઠને તીરે તીરે)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.SorthnaTireTire" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="sorthna_tire_tire_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Devotional" data-search="swami ni vato સ્વામીની વાતો devotional">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #105F73;" title="App theme color #105F73"></span>
+                    <div class="policy-title">Swami Ni Vato (સ્વામીની વાતો)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.swaminivato" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="swami_ni_vato_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="swami vivekanand સ્વામી વિવેકાનંદ literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #A7880D;" title="App theme color #A7880D"></span>
+                    <div class="policy-title">Swami Vivekanand (સ્વામી વિવેકાનંદ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.swamiVivekananda" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="swami_vivekananda_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="tulsi kyaro તુલસી-ક્યારો literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #1B2A80;" title="App theme color #1B2A80"></span>
+                    <div class="policy-title">Tulsi Kyaro (તુલસી-ક્યારો)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.tulsiKyaro" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="tulsi_kyaro_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Utilities" data-search="unit converter  utilities">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #324191;" title="App theme color #324191"></span>
+                    <div class="policy-title">Unit Converter</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="unit_converter_en_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Utilities" data-search="unit converter gujarati યુનિટ કન્વર્ટર utilities">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #324191;" title="App theme color #324191"></span>
+                    <div class="policy-title">Unit Converter Gujarati (યુનિટ કન્વર્ટર)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.unitconverteringujarati" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="unit_converter_gu_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Scriptures" data-search="vachanamrut વચનામૃત scriptures">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #83492E;" title="App theme color #83492E"></span>
+                    <div class="policy-title">Vachanamrut (વચનામૃત)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.vachanamrut" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="vachanamrut_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Literature" data-search="vevishal વેવિશાળ literature">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #FEEAE6;" title="App theme color #FEEAE6"></span>
+                    <div class="policy-title">Vevishal (વેવિશાળ)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=com.pramukh.vevishal" target="_blank" rel="noopener">Play Store</a>
+                <a class="badge badge-policy" href="vevishal_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+        <div class="policy-card" data-cat="Health &amp; Yoga" data-search="yogasan in gujarati યોગાસન health &amp; yoga">
+            <div class="card-top">
+                <div class="title-row">
+                    <span class="color-dot" style="background: #719E3D;" title="App theme color #719E3D"></span>
+                    <div class="policy-title">Yogasan in Gujarati (યોગાસન)</div>
+                </div>
+                <p class="policy-meta">Updated Dec 31, 2026</p>
+            </div>
+            <div class="card-actions">
+                <span class="badge badge-soon" title="Coming soon on Google Play">ટૂંક સમયમાં</span>
+                <a class="badge badge-policy" href="yogasan_privacy_policy.html">View Policy</a>
+            </div>
+        </div>
+    </div>
 
+    <div class="empty-state" id="emptyState">
+        કોઈ એપ મળી નથી. બીજું નામ શોધો અથવા <strong>બધી</strong> પસંદ કરો.
     </div>
 </main>
 
 <footer>
-    &copy; 2026 Pramukh Studio &bull; Contact:
+    &copy; 2026 ગુજ્જુ લોકસાહિત્ય (Pramukh Studio) &bull; Contact:
     <a href="mailto:pramukhstudio249@gmail.com">pramukhstudio249@gmail.com</a>
 </footer>
+
+<script>
+(function () {
+    const searchInput = document.getElementById('searchInput');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = Array.from(document.querySelectorAll('.policy-card'));
+    const countLabel = document.getElementById('countLabel');
+    const emptyState = document.getElementById('emptyState');
+    const total = cards.length;
+    let activeFilter = 'All';
+
+    function update() {
+        const q = searchInput.value.trim().toLowerCase();
+        let visible = 0;
+        cards.forEach(function (card) {
+            const okCat = activeFilter === 'All' || card.dataset.cat === activeFilter.replace('&amp;', '&');
+            const okQ = !q || (card.dataset.search || '').indexOf(q) !== -1;
+            const show = okCat && okQ;
+            card.style.display = show ? '' : 'none';
+            if (show) visible++;
+        });
+        countLabel.textContent = visible + ' / ' + total;
+        emptyState.style.display = visible === 0 ? 'block' : 'none';
+    }
+
+    searchInput.addEventListener('input', update);
+    filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            filterBtns.forEach(function (b) { b.classList.remove('active'); });
+            btn.classList.add('active');
+            activeFilter = btn.dataset.filter;
+            update();
+        });
+    });
+})();
+</script>
 
 </body>
 </html>
