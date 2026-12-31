@@ -10,6 +10,8 @@ Hosted via **GitHub Pages** so every app has a clean, permanent `HTTPS` (`200 OK
 
 - **Bhagavad Gita (શ્રીમદ્ ભગવદ્ ગીતા)**: `bhagavad_gita_privacy_policy.html`
 
+- **Bhakt Chintamani in Gujarati (ભક્તચિંતામણી)**: `bhakt_chintamani_privacy_policy.html`
+
 ## How to Add a New App Policy
 1. Add a new file named `<appname>_privacy_policy.html` in this folder.
 2. Add a `<a class="policy-card" href="<appname>_privacy_policy.html">...</a>` entry inside `index.html`.
